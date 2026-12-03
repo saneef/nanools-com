@@ -10,16 +10,16 @@ body {
 	margin: 0;
 }
 
+html {
+	background-color: var(--color-light);
+}
+
 body {
 	display: grid;
 	grid-template-row: 1fr;
-}
-
-html {
 	font-size: var(--step-0);
 	line-height: 1.5;
 	color: var(--color-dark);
-	background-color: var(--color-light);
 }
 
 /*
